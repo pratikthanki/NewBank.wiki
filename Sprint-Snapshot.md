@@ -105,24 +105,3 @@ Have I solved them and how?
 * 
 * 
 * 
-
-## Sprint 6: 27<sup>th</sup> July
-Scrum Master: 
-
-What have I done this week?
-
-* 
-* 
-* 
-
-What problems have I encountered?
-
-* 
-* 
-* 
-
-Have I solved them and how?
-
-* 
-* 
-* 
