@@ -9,17 +9,17 @@ End: 19:38
 - Team Introductions
 - Coursework 1 due on the 10th of August.
 
-**Assigned roles for this week (Scrum 1/Week 2):**
+**Assigned roles for this week (Sprint 1/Week 2):**
 * Product Owner: Svet Anastasov
 * Scrum Master: Pratik Thanki
 * Scrum Team: Ruta Puodziunaite, Ovuokerie Okelezo, Peter Orisadipe
 
-**Scrum 2/Week 3**
+**Sprint 2/Week 3**
 * Product Owner: Ovuokerie Okelezo
 * Scrum Master: Svet Anastasov
 * Scrum Team: Ruta Puodziunaite, Pratik Thanki, Peter Orisadipe
 
-**Scrum 3/Week 4**
+**Sprint 3/Week 4**
 * Product Owner: Pratik Thanki
 * Scrum Master: Ruta Puodziunaite
 * Scrum Team: Svet Anastasov, Ovuokerie Okelezo, Peter Orisadipe
