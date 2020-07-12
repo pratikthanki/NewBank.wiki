@@ -1,4 +1,4 @@
-## Week 1: 6th July
+## Sprint 1: 6<sup>th</sup> July
 Scrum master: Pratik Thanki
 
 What have I done this week?
@@ -21,7 +21,9 @@ Have I solved them and how?
 * Team has worked great together to create foundation for app and tackle requirements 
 * Good team communication/ discussion in PRs to improve code quality
 
-## Week 2: 13th July
+## Sprint 2: 13<sup>th</sup> July
+Scrum Master: Svet Anastasov
+
 What have I done this week?
 
 * 
@@ -40,7 +42,9 @@ Have I solved them and how?
 * 
 * 
 
-## Week 3: 20th July
+## Sprint 3: 20<sup>th</sup> July
+Scrum Master: Ruta Puodziunaite
+
 What have I done this week?
 
 * 
@@ -59,7 +63,9 @@ Have I solved them and how?
 * 
 * 
 
-## Week 4: 27th July
+## Sprint 4: 27<sup>th</sup> July
+Scrum Master: 
+
 What have I done this week?
 
 * 
@@ -79,7 +85,9 @@ Have I solved them and how?
 * 
 
 
-## Week 5: 3rd August
+## Sprint 5: 3<sup>rd</sup> August
+Scrum Master: 
+
 What have I done this week?
 
 * 
@@ -98,7 +106,9 @@ Have I solved them and how?
 * 
 * 
 
-## Week 6: 27th July
+## Sprint 6: 27<sup>th</sup> July
+Scrum Master: 
+
 What have I done this week?
 
 * 
