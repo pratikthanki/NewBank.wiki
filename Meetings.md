@@ -24,17 +24,17 @@ End: 19:38
 * Scrum Master: Ruta Puodziunaite
 * Scrum Team: Svet Anastasov, Ovuokerie Okelezo, Peter Orisadipe
 
-**Development goals for Scrum 1:** Tickets will be moved to the new ‘committed’ column once this is created.
+**Development goals for Sprint 1:** Tickets will be moved to the new ‘committed’ column once this is created.
 
 **Possible Future Enhancements:**
 - Microloan service/P2P Lending
 - Validation of user credentials
 
 **Ceremonies:**
-- Daily scrum via Teams chat.
+- Daily stand-up via Teams chat.
 - Weekly catch up at 6:30pm on Mondays for retrospectives and sprint planning.
 
 **Action Points:**
-- Svet: Add new column to scrum board for what developmental goals are for this scrum.
-- Pratik: will enable the scrum bot in Teams chat, add initial wiki for documentation.
+- Svet: Add new column to Sprint board for what developmental goals are for this Sprint.
+- Pratik: will enable the Sprint bot in Teams chat, add initial wiki for documentation.
 - Ruta: send out invite for weekly retrospectives & sprint planning.
