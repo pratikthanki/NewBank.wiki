@@ -13,7 +13,7 @@ What problems have I encountered?
 
 * Re-structuring project to support unit-testing took more work than expected
 * Setting up code coverage via [codecov](https://codecov.io/) was a little tricky
-* Issue getting PR and branch rules set-up bra (thanks @Ruta!)
+* Issue getting PR and branch rules set-up (thanks @Ruta!)
 
 Have I solved them and how?
 
