@@ -6,4 +6,6 @@ Here you will find;
 - Idea boards of weekly [retro's](https://github.com/pratikthanki/NewBank/wiki/Team-Retrospectives)
 - Weekly snapshot of the [sprint](https://github.com/pratikthanki/NewBank/wiki/Sprint-Snapshot)
 
+Our team [project board](https://github.com/pratikthanki/NewBank/projects/1) details everything we are working on. 
+
 Thanks for taking the time to read our wiki! 😄 
