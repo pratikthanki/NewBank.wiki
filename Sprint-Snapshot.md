@@ -1,5 +1,6 @@
 ## Sprint 1: 6<sup>th</sup> July
-Scrum master: Pratik Thanki
+
+**Scrum master: Pratik Thanki**
 
 What have I done this week?
 
@@ -20,6 +21,26 @@ Have I solved them and how?
 * Issues have now been resolved. 
 * Team has worked great together to create foundation for app and tackle requirements 
 * Good team communication/ discussion in PRs to improve code quality
+
+**Product Owner: Svetoslav Anastasov**
+
+What have I done this week?
+
+* Helped prioritese work and organise sprint board
+* Started designing the command line interface and app workflow. 
+* Worked on https://github.com/pratikthanki/NewBank/issues/12
+* * Implemented a menu of options that would improve UX and handle user input.
+* * Menu options support existing fucntionality (i.e MOVE, NEWACCOUNT)
+
+What problems have I encountered?
+
+* Had some trouble getting the project loaded in InteliJ.
+* Had an issue with the code where the closing statement for the bufferreader was causing the server to crash. 
+
+Have I solved them and how?
+
+* Most issues have now been resolved. 
+* Team collaboration and discussion in PRs to improve code quality.
 
 ## Sprint 2: 13<sup>th</sup> July
 Scrum Master: Svet Anastasov
