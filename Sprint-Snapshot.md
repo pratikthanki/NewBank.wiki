@@ -29,8 +29,8 @@ What have I done this week?
 * Helped prioritese work and organise sprint board
 * Started designing the command line interface and app workflow. 
 * Worked on https://github.com/pratikthanki/NewBank/issues/12
-* * Implemented a menu of options that would improve UX and handle user input.
-* * Menu options support existing fucntionality (i.e MOVE, NEWACCOUNT)
+  * Implemented a menu of options that would improve UX and handle user input.
+  * Menu options support existing fucntionality (i.e MOVE, NEWACCOUNT)
 
 What problems have I encountered?
 
