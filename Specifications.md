@@ -1,0 +1,1 @@
+Here you can find a set of specifications for work items with unclear implementation details so we took the decision to propose and document before a team decision was made.
