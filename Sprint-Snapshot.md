@@ -47,21 +47,22 @@ Scrum Master: Svet Anastasov
 
 What have I done this week?
 
-* 
-* 
-* 
+* Team sprint board is organised
+* Task have been allocated accordingly
+* Worked on implementing a solution for https://github.com/pratikthanki/NewBank/issues/3
+* PR reviews and discussions
 
 What problems have I encountered?
 
-* 
-* 
-* 
+* Re-structuring the project to improve class structure
+* Restructuring unit test so developers would be able to inject and reset static data per test.
+* External time pressures for differet members of the team, as all of us are busy with work and we didn't manage to completed all of the planned tasks
 
 Have I solved them and how?
 
-* 
-* 
-* 
+* Problems 1 and 2 required research, analysis and a lot of testing.
+* Communication has been good, as we get a lot of productive disccuions through PR reviews.
+* Trying to use various tools (i.e Microsoft Teams Bot) in order to ask people to check in and stay up to date.
 
 ## Sprint 3: 20<sup>th</sup> July
 Scrum Master: Ruta Puodziunaite
