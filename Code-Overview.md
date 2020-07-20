@@ -13,6 +13,7 @@ The NewBank application will have a menu offered via command line interface. The
 
 ### PAY command
 Allow a user to pay his payees that have an account with NewBank by providing a command PAY followed by the name of the person or company, followed by amount.
-Command syntax: PAY <Recipient> <Amount> <Outgoing Account>
+
+Command syntax: PAY 'Recipient' 'Amount' 'Outgoing Account'
 
 # Server
