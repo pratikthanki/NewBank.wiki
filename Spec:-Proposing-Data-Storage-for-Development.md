@@ -19,5 +19,5 @@ Please feel to critique and let me know your thoughts
 
 
 
-[Database Comparisons](https://db-engines.com/en/system/Derby%3BH2%3BHyperSQL)
+[Please Click to see Database Comparisons](https://db-engines.com/en/system/Derby%3BH2%3BHyperSQL)
 
