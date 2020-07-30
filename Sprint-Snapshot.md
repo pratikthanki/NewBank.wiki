@@ -69,21 +69,19 @@ Scrum Master: Ruta Puodziunaite
 
 What have I done this week?
 
-* 
-* 
-* 
+* Implemented logic for credit cards and savings accounts, that pay out interest and can be used to set up standing orders
+* Most of the fundamental goals of the project have been completed, finishing touches added to these
+* Prioritised the tickets to ensure that we can deliver what is required, and assigned tickets to balance the workload.
 
 What problems have I encountered?
 
-* 
-* 
-* 
+* Different versions of Java were used by team members, causing issues downstream. This has now been rectified, and the whole team is using Java 8.
+* Due to work closely related between a few team members, and the ongoing refactoring and restructuring to improve the flow of the application, there have been some git conflicts that needed to be resolved.
 
 Have I solved them and how?
 
-* 
-* 
-* 
+* We have decided to use Java 8 as this is the version that Maven was already set up to use. Confirmed with the team that this is the version everyone will use going forward.
+* Everyone resolved conflicts in a timely manner to deliver on the sprint goals.
 
 ## Sprint 4: 27<sup>th</sup> July
 Scrum Master: 
