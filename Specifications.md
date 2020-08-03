@@ -2,4 +2,4 @@ Here you can find a set of specifications for work items with unclear implementa
 - [User Auth](https://github.com/pratikthanki/NewBank/wiki/Spec:-User-Authentication)
 - [Data Storage](https://github.com/pratikthanki/NewBank/wiki/Spec:-Data-Storage)
 - [Mutation Testing](https://github.com/pratikthanki/NewBank/wiki/Spec:-Mutation-Testing)
-- [Trading API](https://github.com/pratikthanki/NewBank/wiki/Trading-API)
+- [Trading API](https://github.com/pratikthanki/NewBank/wiki/Spec:-Trading-API)
