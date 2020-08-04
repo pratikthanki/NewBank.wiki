@@ -84,7 +84,7 @@ Have I solved them and how?
 * Everyone resolved conflicts in a timely manner to deliver on the sprint goals.
 
 ## Sprint 4: 27<sup>th</sup> July
-Scrum Master: 
+Scrum Master: Peter Orisadipe
 
 What have I done this week?
 
@@ -106,7 +106,7 @@ Have I solved them and how?
 
 
 ## Sprint 5: 3<sup>rd</sup> August
-Scrum Master: 
+Scrum Master: Ovukerie Okelezo
 
 What have I done this week?
 
