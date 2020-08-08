@@ -24,6 +24,16 @@ End: 19:38
 * Scrum Master: Ruta Puodziunaite
 * Scrum Team: Svet Anastasov, Ovuokerie Okelezo, Peter Orisadipe
 
+**Sprint 4/Week 5**
+* Product Owner: Ovuokerie Okelezo
+* Scrum Master: Peter Orisadipe
+* Scrum Team: Svet Anastasov, Pratik Thanki, Ruta Puodziunaite
+
+**Sprint 5/Week 6**
+* Product Owner: Peter Orisadipe
+* Scrum Master: Ovuokerie Okelezo
+* Scrum Team: Svet Anastasov, Pratik Thanki, Ruta Puodziunaite
+
 **Development goals for Sprint 1:** Tickets will be moved to the new ‘committed’ column once this is created.
 
 **Possible Future Enhancements:**
