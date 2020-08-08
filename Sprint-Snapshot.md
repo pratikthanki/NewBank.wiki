@@ -107,22 +107,22 @@ Have I solved them and how?
 
 
 ## Sprint 5: 3<sup>rd</sup> August
-Scrum Master: Ovukerie Okelezo
+Scrum Master: Ovuokerie Okelezo
 
 What have I done this week?
 
-* 
-* 
-* 
+* Implement a persistent database with H2
+* Mutation testing was implemented
+* Performed code review for teammates
 
 What problems have I encountered?
 
-* 
-* 
-* 
+* Merge conflict problems
+* Mutation score reduction due to low number of unit testing
+* Tests interfering with other tests. Running a test on its own passes but as part of a build it fails
 
 Have I solved them and how?
 
-* 
-* 
-* 
+* Resolved merge conflicts by comparing local changes with remote change.
+* Increase mutation score by adding unit tests that were missed.
+* Resolved this by analyzing all the tests, for example in the savingsTest.java, it had an unused newBank variable. Removing the variables resolved the problem.
