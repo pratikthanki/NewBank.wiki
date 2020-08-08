@@ -88,21 +88,22 @@ Scrum Master: Peter Orisadipe
 
 What have I done this week?
 
-* 
-* 
-* 
+* Facilitated sprint planning to create the sprint backlog.
+* Created New Customer Registration feature for NewBank and reviewed PRs created by team members.
+* Encouraged continuous team communication. 
 
 What problems have I encountered?
 
-* 
-* 
-* 
+* Code conflict resulting from delayed code merger with/pull from the master repository.
+* Simultaneous update to common code (i.e. code affecting application features being implemented by other developers).
+* Timezone and individual schedules impacting team communication (i.e. delayed responses).
 
 Have I solved them and how?
 
-* 
-* 
-* 
+* Additional meetings / focused discussion with more experienced development team members on resolution to code conflict. 
+* More frequent code pulls from master repository to keep abreast of current codebase state.
+* Improved communication through use of messaging platforms (including WhatsApp occasionally). 
+* Avoidance of update to common code areas  without prior discussion with team.
 
 
 ## Sprint 5: 3<sup>rd</sup> August
