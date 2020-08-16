@@ -25,9 +25,9 @@ End: 19:38
 * Scrum Team: Svet Anastasov, Ovuokerie Okelezo, Peter Orisadipe
 
 **Sprint 4/Week 5**
-* Product Owner: Ovuokerie Okelezo
+* Product Owner: Ruta Puodziunaite
 * Scrum Master: Peter Orisadipe
-* Scrum Team: Svet Anastasov, Pratik Thanki, Ruta Puodziunaite
+* Scrum Team: Svet Anastasov, Pratik Thanki, Ovuokerie Okelezo
 
 **Sprint 5/Week 6**
 * Product Owner: Peter Orisadipe
